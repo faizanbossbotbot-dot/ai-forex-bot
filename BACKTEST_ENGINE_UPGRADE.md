@@ -1,0 +1,2 @@
+# Backtest engine upgrade
+`/api/backtest` now uses `backtest_engine.py`: up to 5,000 MT5 bars; close-derived EMA crossover applied on the next bar; historical spread when available; configurable slippage and commission; return, drawdown, position changes, Sharpe proxy and equity curve. Validates inputs and shuts MT5 down in a finally block. Limitations: no lot sizing, swap, tick-level fill simulation, market impact, walk-forward or out-of-sample validation. Missing historical spread is treated as zero and disclosed. Research only; no orders.

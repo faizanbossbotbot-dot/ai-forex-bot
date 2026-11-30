@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>One Minute Signal</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="terminal">
+    <header><div class="brand">ONE MINUTE <span>TRADING SIGNAL</span></div><div class="timeframe">M1</div></header>
+    <section class="selector">
+      <label for="symbol">PAIR</label>
+      <select id="symbol"><option value="">Loading broker pairs…</option></select>
+      <button id="get-signal">GET SIGNAL</button>
+    </section>
+    <section id="signal-card" class="signal-card" aria-live="polite">
+      <div id="signal" class="signal wait">WAIT</div>
+      <div class="levels">
+        <div><span>ENTRY</span><strong id="entry">—</strong></div>
+        <div><span>STOP LOSS</span><strong id="sl">—</strong></div>
+        <div><span>TAKE PROFIT</span><strong id="tp">—</strong></div>
+      </div>
+      <p id="message">Select a pair and request the latest completed-candle signal.</p>
+    </section>
+    <footer>Signals only · M1 completed candles · No trades are placed</footer>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
